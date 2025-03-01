@@ -227,4 +227,5 @@ fmt.Println(len(s8), cap(s8), s8) // 4 4 [3 4 88 66]
 
 Результат в памяти:
 
-![](pic/slice-subslice.png)
+![](https://github.com/he11ca7/he11ca7-cs/blob/main/golang/pic/slice-subslice.png)
+
